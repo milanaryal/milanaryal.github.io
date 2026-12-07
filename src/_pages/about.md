@@ -45,7 +45,7 @@ Join me on the following networks and/or websites:
   {% endif %}
   {% if site.author.instagram %}
   <li>
-     <a rel="me" href="https://www.threads.net/@{{ site.author.instagram }}">
+     <a rel="me" href="https://www.threads.com/@{{ site.author.instagram }}">
        {% include icons/threads.svg width="1em" height="1em" class="icon icon-threads" %}
        <br />
        <span class="label">Threads</span>

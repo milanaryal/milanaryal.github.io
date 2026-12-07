@@ -10,4 +10,6 @@ If you want to ask a question, offer feedback, or would just like to say hello i
 
 And if you haven't already figured it out, this is my personal website of which I'm the sole author. I don't take guest posts, advertising, or requests to promote anything.
 
+{% if site.google_api_key %}
 {% include google_maps.html %}
+{% endif %}
